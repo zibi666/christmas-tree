@@ -913,25 +913,6 @@
       g.restore();
     }
 
-    // A few snow specks near the crown
-    const crownDots = mulberry32(606);
-    for (let i = 0; i < 4; i++) {
-      const cy = treeTop + treeH * (0.022 + crownDots() * 0.05);
-      const spread = treeW * 0.004 + (cy - treeTop) * 0.035;
-      g.fillStyle = `rgba(235,249,255,${0.35 + crownDots() * 0.35})`;
-      g.beginPath();
-      g.ellipse(
-        cx + (crownDots() * 2 - 1) * spread,
-        cy,
-        1 + crownDots() * 1.8,
-        0.8 + crownDots() * 1.1,
-        0,
-        0,
-        TAU
-      );
-      g.fill();
-    }
-
     // Moonlit sheen from the upper right
     g.globalCompositeOperation = 'source-atop';
     const sheen = g.createRadialGradient(
