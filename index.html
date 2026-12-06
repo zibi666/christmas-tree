@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#040814" />
+  <meta name="description" content="一棵会发光的圣诞树：轻点挂上彩球，切换灯光，看雪花落下。" />
+  <title>圣诞快乐</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <canvas id="scene" role="img" aria-label="飘雪的圣诞夜，一棵挂满彩灯与彩球的圣诞树"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <header class="hero">
+    <h1>圣诞快乐</h1>
+    <p class="hero-sub">愿星光与灯火，温暖你一整个冬天</p>
+  </header>
+
+  <div class="controls">
+    <p class="hint">轻点圣诞树挂上彩球 · 点击星星或按钮切换灯光</p>
+    <div class="control-row">
+      <button id="theme-btn" type="button" aria-label="切换灯光颜色主题">
+        <span class="btn-dot" aria-hidden="true"></span>
+        <span>切换灯光</span>
+      </button>
+      <span class="theme-name" id="theme-name" aria-live="polite">经典彩灯</span>
+    </div>
+  </div>
+
+  <noscript>
+    <p class="noscript">请开启浏览器的脚本功能，才能点亮这棵圣诞树。</p>
+  </noscript>
+
+  <script src="./main.js" defer></script>
+</body>
+</html>
